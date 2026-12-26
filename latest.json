@@ -1,0 +1,34 @@
+{
+  "version": "2.8.10",
+  "tag": "v2.8.10",
+  "published_at": "2026-12-26T03:02:50Z",
+  "description": "VSTV + 央视频 Python 网关定制版（YSP-CP）：动态线路迁移 gitee，新增动态优选长期源",
+  "assets": {
+    "arm": "https://cdn.jsdelivr.net/gh/fanghengxuan/vstv-ysp-cp-releases@main/apk/vstv-2.8.10-yspcp-gitee-migrate1.apk",
+    "arm_av3a": "https://cdn.jsdelivr.net/gh/fanghengxuan/vstv-ysp-cp-releases@main/apk/vstv-2.8.10-yspcp-gitee-migrate1.apk",
+    "arm64-v8a": "https://cdn.jsdelivr.net/gh/fanghengxuan/vstv-ysp-cp-releases@main/apk/vstv-2.8.10-yspcp-gitee-migrate1.apk",
+    "armeabi-v7a": "https://cdn.jsdelivr.net/gh/fanghengxuan/vstv-ysp-cp-releases@main/apk/vstv-2.8.10-yspcp-gitee-migrate1.apk",
+    "x86": "https://cdn.jsdelivr.net/gh/fanghengxuan/vstv-ysp-cp-releases@main/apk/vstv-2.8.10-yspcp-gitee-migrate1.apk",
+    "x86_64": "https://cdn.jsdelivr.net/gh/fanghengxuan/vstv-ysp-cp-releases@main/apk/vstv-2.8.10-yspcp-gitee-migrate1.apk",
+    "harmony": "https://cdn.jsdelivr.net/gh/fanghengxuan/vstv-ysp-cp-releases@main/apk/vstv-2.8.10-yspcp-gitee-migrate1.apk"
+  },
+  "schema": 1,
+  "versionName": "2.8.10",
+  "versionCode": 200801101,
+  "packageName": "com.vesaa.mytv",
+  "minSdk": 24,
+  "abis": [
+    "arm64-v8a"
+  ],
+  "signingSha256": "dc91a04af064fa4991ceeab800381284cb1f41468f4e8d6a9781ee0994b849d1",
+  "publishedAt": "2026-12-26T03:02:50Z",
+  "apk": {
+    "name": "vstv-2.8.10-yspcp-gitee-migrate1.apk",
+    "size": 18162840,
+    "sha256": "ab474bf2ce6c264a0d049479397257a6732daedec7683c71769e915b7bea1c84",
+    "urls": [
+      "https://cdn.jsdelivr.net/gh/fanghengxuan/vstv-ysp-cp-releases@main/apk/vstv-2.8.10-yspcp-gitee-migrate1.apk",
+      "https://raw.githubusercontent.com/fanghengxuan/vstv-ysp-cp-releases/main/apk/vstv-2.8.10-yspcp-gitee-migrate1.apk"
+    ]
+  }
+}
